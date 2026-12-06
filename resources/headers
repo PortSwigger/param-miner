@@ -15,6 +15,7 @@ access-control-request-method
 age
 akamai-client-ip
 allow
+api-version
 authorization
 authenticate
 cache-control
@@ -77,6 +78,7 @@ vary
 via
 www-authenticate
 warning
+x-api-version
 x-content-type-options
 x-dns-prefetch-control
 x-forwarded-for
